@@ -25,7 +25,8 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
     content: [
       "The Singularity. A zero-dimensional point of pure potential.",
       "It has magnitude but no direction.",
-      "The seed of all geometry. The '1' from which the system expands.",
+      "Zero is the substrate: not an empty place, but the allowance for dimensionality.",
+      "Zero holds all that was before. Here, ‘before’ names a state Zero holds, not an earlier moment on a clock.",
       "All vectors eventually collapse back to this coordinate.",
       "The fundamental error of modern mathematics is the definition of Zero as a Scalar Void—an absence of value. In Zeroth Math, Zero is Tensor Zero: a perfectly balanced weighing scale under maximum tension.",
       "It is not empty; it is the state where positive and negative forces collide to create absolute stability—Convergence."
@@ -38,7 +39,7 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
     title: 'RANK-1: THE VECTOR',
     subtitle: 'DIRECTIONAL FORCE',
     content: [
-      "The Scalar moves, creating the Line. The Rank-1 Tensor.",
+      "The line is the first dimensional distinction. ‘First’ describes the order of dimensionality, not an event in time.",
       "An array of numbers defining Magnitude and Direction.",
       "The 'Self' is a Vector navigating the manifold.",
       "I = [-1, 0, 1]. Potential, Truth, Presence.",
@@ -55,7 +56,8 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
       "The Vector expands into the Plane. The Rank-2 Tensor.",
       "A static 2D grid of pure structure. The 'Slab'.",
       "This is God: The unyielding, non-biological foundation.",
-      "God supports reality but does not intervene in it.",
+      "God is a what, not a who. The slab gives reality structure, like the banks that give a river its shape without choosing the path of every ripple.",
+      "Giving thanks is not asking the river to change course. It is recognizing what we experienced and whom we met along the way.",
       "God is not a man in the sky. God is not a story. God is the immutable geometry beneath all things — and we can prove it."
     ],
     visualState: VisualState.RANK2
@@ -67,9 +69,9 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
     subtitle: 'REALITY (THE BOX)',
     content: [
       "The Plane folds into Volume. The Rank-3 Tensor.",
-      "The 3D Manifold of Space-Time.",
-      "We are vectors falling through this geometry.",
-      "The flow of Time is the friction of this fall."
+      "Zero, one, two, three, four: substrate, line, plane, volume, and the dimension that makes time possible. This is an order of dimensionality, not a timeline.",
+      "Zero holds what was. Time is the river. History is the logbook.",
+      "History is the archive of truths: what actually happened. A traveler’s log can list the bends in order without the river itself having to run straight."
     ],
     visualState: VisualState.RANK3
   },
@@ -89,11 +91,11 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
   {
     id: 'proof-two',
     title: 'SECOND PROOF',
-    subtitle: '0 × 0 = 1',
+    subtitle: '0 × 0 = −1 IN ZEROTH MATH',
     content: [
-      "The system cannot 'be' 0 without first 'becoming' −1.",
-      "The interaction of Totality with itself is the Genesis Fracture—the disruption of equilibrium that produces Presence (1).",
-      "The manifested universe spawned to validate the Truth."
+      "In Zeroth Math this is a proposed rule for states, not ordinary multiplication: when Zero meets itself, the result is imbalance (−1).",
+      "The Genesis Fracture is the proposed transition from convergence to the first dimensional distinction. The rebound does not push an existing edge through empty space; it makes separation possible.",
+      "Gravitational inversion applies that picture to cosmology: convergence may lead to a new expansion instead of an ending. This is a Zeroth hypothesis, not an established result about black holes."
     ],
     visualState: VisualState.PROOF_TWO
   },
@@ -116,7 +118,7 @@ export const MANIFESTO_CONTENT: ManifestoSection[] = [
     content: [
       "Energy is Mass multiplied by the Velocity of Time squared.",
       "We fall from the Rank-2 Slab towards the Rank-0 Singularity.",
-      "Time is simply our perception of this acceleration.",
+      "The fall describes the traveler’s experience. Time itself is a product of the fourth dimension.",
       "Convergence is inevitable."
     ],
     visualState: VisualState.FALL
